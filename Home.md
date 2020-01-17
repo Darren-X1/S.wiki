@@ -5,7 +5,7 @@
 
 ##### 套餐介绍
 
-| Pass Bronze  |  &nbsp; Pass Silver &nbsp; | Pass Gold | Pass Platinum | Pass Diamond |
+| Pass Bronze  |   Pass Silver  | Pass Gold | Pass Platinum | Pass Diamond |
 | :---------: | :--------:| :--------: | :----------: | :----------: |
 | ￥228.00 / 年 | ￥98.00 / 季 <br> ￥328.00 / 年 | ￥488.00 / 年 | ￥688.00 / 年 | ￥888.00 / 年 |
 | 国际标准- Global | 国际标准 - Global <br/>大陆中继 - BGP <br/> 中国大陆 - BGP | 国际标准 - Global <br>大陆中继 - BGP <br> 中国大陆 - BGP <br> 国际专线 - IPLC | 国际标准 - Global <br> 大陆中继 - BGP <br> 中国大陆 - BGP <br> 国际专线 - IPLC <br> 大陆优化节点 - Pro | 国际标准 - Global <br> 大陆中继 - BGP <br> 中国大陆 - BGP <br> 国际专线 - IPLC <br> 大陆优化 - Pro |
